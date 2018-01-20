@@ -25,5 +25,5 @@ The following are the softwares required for Advanced Software Engineering proje
 ![Ionic CLI](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/Ionic.png)
 13.Installed Node JS Editor
 ![Node JS](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/Node%20JS.png)
-14. Installed Java 
+14.Installed Java 
 ![Java](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/java.png)
