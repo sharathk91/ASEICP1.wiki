@@ -11,6 +11,19 @@ The following are the softwares required for Advanced Software Engineering proje
 ![Commited changes](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/committed%20local%20chnages%20to%20remote.png)
 6.Downloaded github shell
 ![Github shell](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/github%20shell.png)
-7.
+7.Downloaded zenhub plugin for github
+![Zenhub](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/zenhub%20plugin%20for%20github.png)
 8.Signed up and loggedin for Creately Account
 ![Creately Account](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/Creately.png)
+9.Downloaded and installed the webstorm IDE 
+![Webstorm](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/webstorm.png)
+10.Downloaded the Android studio IDE for developing android apps
+![Android Studio](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/Android%20studio.png)
+11.Downloaded and installed Brackets Editor for webdevelopment
+![Brackets](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/Brackets.png)
+12.Installed the Ionic framework
+![Ionic CLI](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/Ionic.png)
+13.Installed Node JS Editor
+![Node JS](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/Node%20JS.png)
+14. Installed Java 
+![Java](https://raw.githubusercontent.com/sharathk91/ASEICP1/master/images/java.png)
